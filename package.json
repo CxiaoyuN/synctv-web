@@ -16,7 +16,7 @@
     "@swarmcloud/hls": "^2.15.8",
     "@swarmcloud/media": "^1.2.4",
     "@vueuse/core": "^11.0.3",
-    "@vueuse/router": "^11.0.3",
+    "@vueuse/router": "^13.9.0",
     "animate.css": "^4.1.1",
     "artplayer": "^5.2.3",
     "artplayer-plugin-danmuku": "^5.1.6",
